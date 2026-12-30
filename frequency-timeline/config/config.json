@@ -149,10 +149,16 @@
     },
     {
       "id": "kid",
-      "label": "Kid voices",
+      "label": "Kids’ voices",
       "minHz": 250,
       "maxHz": 400,
       "imageSrc": "/icons/kid.png"
+    },
+    {
+      "id": "baby",
+      "label": "Baby crying",
+      "minHz": 250,
+      "maxHz": 700
     },
     {
       "id": "birdsong",
@@ -163,7 +169,7 @@
     },
     {
       "id": "dogwhistle",
-      "label": "Dog Whistle",
+      "label": "Dog whistle",
       "minHz": 20000,
       "maxHz": 40000,
       "imageSrc": "/icons/dogwhistle.png"
